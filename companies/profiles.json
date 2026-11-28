@@ -7812,6 +7812,10 @@
   "logoUrl": "https://s101-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/043/310/original/LinkedIn_Logo_16x9.jpg?1643793940",
   "name": "MOIA GmbH"
  },
+ "greenhouse:mojangab": {
+  "fetchedAt": "2026-11-28T14:34:19.306631+00:00",
+  "name": "Mojang Studios"
+ },
  "greenhouse:moloco": {
   "fetchedAt": "2026-11-18T14:31:17.067428+00:00",
   "name": "Moloco"
@@ -9031,6 +9035,10 @@
   "fetchedAt": "2026-11-09T11:36:40.531307+00:00",
   "name": "Tensordyne"
  },
+ "greenhouse:tensorops": {
+  "fetchedAt": "2026-11-28T14:34:19.306631+00:00",
+  "name": "TensorOps"
+ },
  "greenhouse:tenstorrent": {
   "fetchedAt": "2026-11-09T07:28:28.413241+00:00",
   "name": "Tenstorrent"
@@ -9111,6 +9119,10 @@
  "greenhouse:tide": {
   "fetchedAt": "2026-11-09T07:28:28.413241+00:00",
   "name": "Careers at Tide"
+ },
+ "greenhouse:tigera": {
+  "fetchedAt": "2026-11-28T14:34:19.306631+00:00",
+  "name": "Tigera"
  },
  "greenhouse:timeleft": {
   "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
