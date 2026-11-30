@@ -2255,6 +2255,12 @@
   "name": "JOOR",
   "website": "https://www.joor.com/"
  },
+ "ashby:joyteractive": {
+  "fetchedAt": "2026-11-30T17:17:21.919214+00:00",
+  "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/7109b7fa-b2a1-478c-9452-923a14ea5432/478d57c1-c325-4b31-8989-899b58206b79/9fa11bf3-2d56-4c07-9fce-a66d98ff2d53.png",
+  "name": "Joyteractive",
+  "website": "https://joyteractive.com/"
+ },
  "ashby:julius": {
   "fetchedAt": "2026-11-09T14:23:56.871595+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/b4801f92-bb9e-4d04-a4a5-9191f60a6732/e80708fe-2474-4abf-83b9-6d2c31ec0807/8ab57f29-7d6f-4338-8892-7e6e1d219789.png",
@@ -4862,6 +4868,12 @@
   "name": "Teza Technologies",
   "website": "https://www.teza.com/"
  },
+ "ashby:tfc": {
+  "fetchedAt": "2026-11-30T17:17:21.919214+00:00",
+  "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/44704448-8906-4f48-a92a-c56a72783293/9a16457e-29e2-4cc1-90ca-22ae8caf3821/15bce3e4-975c-49de-a7f0-64f7a9c5927a.png",
+  "name": "The Forecasting Company",
+  "website": "https://www.theforecastingcompany.com/"
+ },
  "ashby:the job sauce": {
   "fetchedAt": "2026-11-09T14:23:56.871595+00:00",
   "name": "The Job Sauce",
@@ -5935,6 +5947,10 @@
   "fetchedAt": "2026-11-21T13:52:01.082905+00:00",
   "name": "Join Our Talent Community"
  },
+ "greenhouse:axq": {
+  "fetchedAt": "2026-11-30T17:17:21.919214+00:00",
+  "name": "AXQ Capital"
+ },
  "greenhouse:axs": {
   "fetchedAt": "2026-11-09T11:36:40.531307+00:00",
   "name": "AXS"
@@ -6609,6 +6625,10 @@
  "greenhouse:dwelly": {
   "fetchedAt": "2026-11-09T14:23:56.871595+00:00",
   "name": "Dwelly"
+ },
+ "greenhouse:dyopath": {
+  "fetchedAt": "2026-11-30T17:17:21.919214+00:00",
+  "name": "DYOPATH"
  },
  "greenhouse:easygo": {
   "fetchedAt": "2026-11-11T13:06:37.058817+00:00",
@@ -8881,6 +8901,10 @@
   "fetchedAt": "2026-11-09T11:36:40.531307+00:00",
   "name": "Sphinx Defense"
  },
+ "greenhouse:spinnakersupport": {
+  "fetchedAt": "2026-11-30T17:17:21.919214+00:00",
+  "name": "Spinnaker Support"
+ },
  "greenhouse:splitero": {
   "fetchedAt": "2026-11-09T14:23:56.871595+00:00",
   "name": "Splitero"
@@ -9103,6 +9127,10 @@
  "greenhouse:think-cell": {
   "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
   "name": "think-cell"
+ },
+ "greenhouse:thirdbridge": {
+  "fetchedAt": "2026-11-30T17:17:21.919214+00:00",
+  "name": "Third Bridge"
  },
  "greenhouse:thoughtworks": {
   "fetchedAt": "2026-11-10T13:52:32.487487+00:00",
