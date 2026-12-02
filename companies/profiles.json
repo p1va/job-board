@@ -6,7 +6,7 @@
   "website": "https://0g.ai/"
  },
  "ashby:10xteam": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/2dfff8ba-3442-4834-8c5b-c7dbb9b39cc0/b38108be-fc98-4d6d-90a3-785166cd6028/2fa77255-b37b-4903-926d-d55c5cdcdc0a.png",
   "name": "10x Team",
   "website": "https://10x.team/"
@@ -30,7 +30,7 @@
   "website": "https://42dot.ai"
  },
  "ashby:5bluesoftware": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/51301d8f-5afd-4afc-bebd-3368a2eb793e/f154e41f-6f35-4e6c-9b59-cf2fe1c29bbf/d3c080c3-475d-4946-9950-373c30d78cba.png",
   "name": "5Blue Software",
   "website": "https://www.5bsoftware.com/"
@@ -42,7 +42,7 @@
   "website": "https://www.getyourguide.com"
  },
  "ashby:8returns": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/b7f6b21e-166c-4ba6-a655-bd53bceef2bc/8ec52849-6811-4a56-ad8e-8b5826591bf9/1f574e61-3182-4929-a35e-b9ce3ce467a7.png",
   "name": "8returns GmbH",
   "website": "https://www.8returns.com"
@@ -137,7 +137,7 @@
   "website": "https://aim-solutions.nl/"
  },
  "ashby:aios": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/65637f55-1b6b-4244-bd9e-2e72e255233a/514061e2-f559-4c1e-8e23-282681c5cee1/fdfcfc47-6195-4756-9fad-fe81602cb04e.png",
   "name": "AIOS",
   "website": "https://aiosmedical.notion.site/"
@@ -284,7 +284,7 @@
   "website": "http://antithesis.com"
  },
  "ashby:anyone-ai": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/d175fdeb-2bfe-4149-bd3b-a23aadb66345/8623ca5a-a8a8-4de8-9ed2-0fba7a62a11b/9b71b649-aa65-43e8-b1c7-46ba056dd668.png",
   "name": "Anyone AI",
   "website": "https://www.anyoneai.com/"
@@ -314,7 +314,7 @@
   "website": "https://www.appliedintuition.com/"
  },
  "ashby:aptura": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/a7bc0cad-ad91-4ec4-9549-524af483d09f/66053c7f-64d5-496e-ab3a-334db8815194/31687f54-c7fe-4adf-878f-2add9a42eb6b.png",
   "name": "Aptura",
   "website": "https://aptura.ai/"
@@ -439,7 +439,7 @@
   "website": "https://avantos.ai/"
  },
  "ashby:avelios-medical": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/668d274f-2314-4670-a9c5-e3c88f277bcd/22fbafd7-05df-4f7a-a4f3-f31e2e789839/842892d3-2f3a-4dfa-a4c4-7ee90b036c1e.png",
   "name": "Avelios Medical",
   "website": "https://www.avelios.com/"
@@ -480,7 +480,7 @@
   "website": "https://www.b2spin.com/"
  },
  "ashby:babbel": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "Babbel",
   "website": "https://www.babbel.com/"
  },
@@ -526,7 +526,7 @@
   "website": "https://thanksben.com"
  },
  "ashby:beparallel": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/e4b22446-5ce8-4cf1-a67c-527ca902f4b4/3a3f31de-20bf-4244-9bc4-63a245cff119/fd4e7fa1-c456-4b67-88a5-58d928000413.png",
   "name": "Parallel",
   "website": "https://www.beparallel.com/fr/"
@@ -542,6 +542,12 @@
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/24dd3ea4-1b43-4427-b8d3-fca5954a8a08/15fa7d03-61f6-48c3-8a65-e5f7b0561a23/1943ef02-7792-4bfc-8692-6c57ebebf622.png",
   "name": "Bettermile",
   "website": "https://bettermile.com/"
+ },
+ "ashby:betterup": {
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
+  "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/c35c6249-098d-47dc-86b6-84f52bd44adc/de84b161-2b7e-48b7-9aa8-91b0f2b1efd9/9e3f4cc7-9d38-4ef2-a3b2-f9e3b0ac68d5.png",
+  "name": "BetterUp",
+  "website": "https://www.betterup.com/"
  },
  "ashby:beyondmath": {
   "fetchedAt": "2026-11-09T11:36:40.531307+00:00",
@@ -628,9 +634,9 @@
   "website": "https://www.block-tech.io/"
  },
  "ashby:blp-digital": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/5c49dee5-f7ff-4201-8fa7-d34e71aca624/21174b9d-5d5d-4d6f-ad66-6d491d397e50/456c4722-5c24-49b0-9475-03079e9e8bf1.png",
-  "name": "BLP Digital AG",
+  "name": "BLP",
   "website": "https://www.blp-digital.com/career"
  },
  "ashby:boldgames": {
@@ -681,7 +687,7 @@
   "website": "https://www.bunch.capital"
  },
  "ashby:bureau": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/eadb4172-e32d-48aa-b2d2-1be048f84b9c/367f671a-9758-4c12-adee-49ec0b0f1703/eeda9ec5-2f10-47ef-ab09-582a9ff15ad0.png",
   "name": "Bureau",
   "website": "https://bureau.id/"
@@ -747,7 +753,7 @@
   "website": "https://cartesia.ai"
  },
  "ashby:carwow": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/5fd288ca-0909-40bd-9a5e-726c54a06e96/374afaa4-9772-4e83-8bf4-6595d174cbb5/b2a18448-b502-44a2-a41d-53e8571d3515.png",
   "name": "Carwow",
   "website": "https://www.carwow.co.uk"
@@ -771,7 +777,7 @@
   "website": "https://www.ceezer.earth/"
  },
  "ashby:cello": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/b4f06337-9863-46ff-9135-18b44092d62e/9fc52e37-e346-4273-928b-e0e576cd6039/88e8962e-3eeb-4d38-9f63-6de84831f8a8.png",
   "name": "Cello",
   "website": "https://cello.so/"
@@ -789,7 +795,7 @@
   "website": "https://www.cerve.com/"
  },
  "ashby:chainalysis-careers": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/2deb74f7-ddd3-4d10-95b3-dc15200158a7/67934af6-17ef-4b0a-939b-408a5d2324ef/875d3684-73bd-4bb0-9d8f-591dcd62f90c.png",
   "name": "Chainalysis"
  },
@@ -908,7 +914,7 @@
   "website": "https://coder.com/"
  },
  "ashby:codesphere": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/7fd9c456-e6fd-4d76-86f0-52b82609fbfc/3efae879-86d0-4147-b49b-e34c71a979c1/d6750dfb-afb0-4e31-ad8c-cc7e8e73bd23.png",
   "name": "Codesphere",
   "website": "https://codesphere.com/"
@@ -1033,7 +1039,7 @@
   "website": "https://www.cosuno.com"
  },
  "ashby:crackenagi": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/8fd0335e-5a2d-43e5-ae3d-a108bb9726e1/ff9c1c74-2363-4d43-a24b-951acba15a87/6c447bd8-18e2-4d0b-946f-2482120776ad.png",
   "name": "Cracken",
   "website": "https://cracken.ai/"
@@ -1069,7 +1075,7 @@
   "website": "https://www.cusp.ai/"
  },
  "ashby:cyberhaven": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/7b223dbc-d7e4-449e-9853-2a2c468c5acc/c5da958b-25d2-409c-92ae-4deb76d001b2/925d9c0f-1a18-4a0c-a422-a55614155004.png",
   "name": "Cyberhaven",
   "website": "https://www.cyberhaven.com/"
@@ -1093,7 +1099,7 @@
   "website": "https://www.darkroomagency.com/"
  },
  "ashby:dash0": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/5e5ca1d3-2862-4560-ab49-78b8f6e60a22/83bf36b1-d609-43f2-828a-8db080af43d9/d6087676-c22d-4952-8b2f-355cefd26555.png",
   "name": "Dash0",
   "website": "https://www.dash0.com/"
@@ -1135,7 +1141,7 @@
   "website": "https://decagon.ai/"
  },
  "ashby:dedale-intelligence": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/f0c5b9f8-0764-4405-bcc7-a564450380e8/80b386c7-b1ac-46f5-b53b-18eb41f2e505/cbd5d681-a09f-47a7-b4cf-b9fb2bd98750.png",
   "name": "Dedale Intelligence",
   "website": "https://www.dedale.com/"
@@ -1243,13 +1249,13 @@
   "website": "https://docker.com"
  },
  "ashby:docplanner": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/ea01b327-cda4-488b-b4b2-78df0c304436/ebaa4748-5142-4ab2-85dd-b4e03c672d99/436d4d23-4c1e-46ec-99b2-797f58f3a65c.png",
   "name": "Docplanner",
   "website": "https://www.docplanner.com/"
  },
  "ashby:doctolib": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/03a14f79-050d-4f10-84ef-645ded6fadb1/bf3ce64c-eb0b-4cc9-95dc-25a220c93f3e/a48703a7-c7ee-49ed-8256-aef2474f8e4e.png",
   "name": "Doctolib",
   "website": "https://careers.doctolib.com/"
@@ -1260,13 +1266,13 @@
   "name": "doinstruct"
  },
  "ashby:dryft": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/c588b705-6672-4304-aaa9-6649993ee4d8/0f70be93-eb84-40a4-ae65-bcef53814f25/57958a79-b47e-4c1f-87b6-f863f16c0633.png",
   "name": "Dryft",
   "website": "https://dryft.ai"
  },
  "ashby:dualentry": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/90a003a5-39b1-4b2c-b1f7-cd8c1761ad1d/7e1d9f95-45c5-48db-ab6e-a485dc6ab233/7a191e2c-5caa-4b49-92af-62b31d8188fa.png",
   "name": "DualEntry",
   "website": "https://www.dualentry.com/"
@@ -1283,13 +1289,13 @@
   "website": "https://duffel.com"
  },
  "ashby:duna": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/fa07b9e4-1a7b-4a33-a23d-11d16767c6f4/157904ae-78d7-4ea9-b28f-44b2a52a3544/8f9af25d-4e4c-416e-99b5-e0cc85851c0d.png",
   "name": "Duna",
   "website": "https://duna.com/"
  },
  "ashby:dune": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/929bd50e-6019-4373-bc86-477080ad08ce/8f4df7ee-d855-44cb-9411-6fe67b5c761c/858e8ad8-4afb-4671-a066-991e600bae4a.png",
   "name": "Dune",
   "website": "https://www.dune.com/"
@@ -1337,7 +1343,7 @@
   "website": "https://www.educationsuperhighway.org/"
  },
  "ashby:egym": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/e7250d03-2445-471d-a363-dae76ece3035/c22df4aa-5392-4842-afc7-a5e50d85ae12/986f0c03-0f12-4eeb-bb05-cb71318bcd1c.png",
   "name": "EGYM",
   "website": "https://egym.com"
@@ -1355,7 +1361,7 @@
   "website": "https://www.ekumenlabs.com/"
  },
  "ashby:elevenlabs": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/a111821f-6b7a-4825-ad50-c1f4588cd23c/06270063-b4fc-4fa2-a5c7-ca4da452a217/99ed4e54-4fbd-4739-bc74-f63082b2c9ac.png",
   "name": "ElevenLabs",
   "website": "https://elevenlabs.io"
@@ -1581,6 +1587,12 @@
   "name": "Fleetcraft",
   "website": "https://www.fleetcraft.com"
  },
+ "ashby:flink": {
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
+  "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/9162ae58-810a-46a3-a280-b3193ec65a07/adf3fd12-0ba6-4de3-ad91-ad9dbc34b3e3/b84e791a-1356-40c7-a27c-497134e8a1c2.png",
+  "name": "Flink Robotics",
+  "website": "https://www.flink.so"
+ },
  "ashby:flinn": {
   "fetchedAt": "2026-11-10T13:52:32.487487+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/aef0c94c-e539-4c3a-ae9b-278fba23c65b/6b345400-dc29-4f69-a10f-cba5862172a2/7b9e0dc5-9bd2-4c24-9e76-b30745995eb4.png",
@@ -1647,13 +1659,13 @@
   "website": "https://www.foundationhealth.com/"
  },
  "ashby:founders-factory": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/1ae413a0-ccee-4eb2-a742-6a8090973563/fa244fb8-0ae4-4945-8522-7282b72a1c0f/e4508471-bc07-457e-85e7-e138bbaaae44.png",
   "name": "Founders Factory",
   "website": "https://foundersfactory.com/"
  },
  "ashby:foxelligroup": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/b540b9e2-0673-4d2d-91fd-e293658f4f6a/49d9cf9c-0700-47a4-9afc-849eaa195545/5e380dec-1c65-45a5-a6e7-7065ee01e5c0.png",
   "name": "Foxelli Group",
   "website": "https://www.foxelligroup.com/"
@@ -1671,7 +1683,7 @@
   "website": "https://freetrade.io/"
  },
  "ashby:fundamental": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/1b1e708f-6cee-45ff-80e1-39cd6ae75313/5a757a3b-e9fb-4ff6-a10b-36b998240388/eed6649a-ad2a-4aec-88e1-4d063d09128b.png",
   "name": "Fundamental",
   "website": "https://fundamental.tech"
@@ -1743,7 +1755,7 @@
   "website": "https://genomics.com/"
  },
  "ashby:genpeach": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/a4f43c08-4dc4-45e6-9f49-0dec786e4fb4/3f41a7b5-b5fa-4f0a-b482-dfec4250a38f/c56811da-4a7b-4280-9e87-72b4cfdc8f0f.png",
   "name": "GenPeach AI",
   "website": "https://genpeach.ai"
@@ -1962,6 +1974,12 @@
   "name": "hirehire",
   "website": "https://hirehire.me/"
  },
+ "ashby:hive-autonomy": {
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
+  "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/b17c070e-40f6-4619-81e6-b494f781db06/9da3054c-81e6-4592-9880-088c998e1425/e93055c0-5f6f-4404-a23a-d1e04cbb077f.png",
+  "name": "HIVE",
+  "website": "https://hiveautonomy.no/"
+ },
  "ashby:hived": {
   "fetchedAt": "2026-11-10T13:52:32.487487+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/59c3a684-64d3-456c-a861-b2d974dd837e/9b625517-2222-4609-9bbb-cdad6e188df6/23fa9181-1b10-4e2a-91e0-76b1419dd30b.png",
@@ -2058,7 +2076,7 @@
   "website": "https://www.iambic.ai/"
  },
  "ashby:iceye": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/966b03ea-0daf-4486-95a2-185451d1de83/d423a891-6ca3-4a28-b46b-163422ce1965/21c22ab7-e0b4-4196-9f0a-69b58ada0cb6.png",
   "name": "ICEYE",
   "website": "https://www.iceye.com/"
@@ -2220,7 +2238,7 @@
   "website": "https://www.jameda.de/"
  },
  "ashby:jellyfishcareers": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/10c7687a-16e0-4d90-95f2-efff573d25ce/13541f32-3754-4a36-ad62-c7c2beb4c949/3d345b86-d8bc-4a6c-bf03-0ed500359951.png",
   "name": "Jellyfish",
   "website": "https://www.jellyfish.com/"
@@ -2378,8 +2396,8 @@
   "website": "https://www.korodrogerie.de/"
  },
  "ashby:kota": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
-  "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/fc2af6d5-1abc-4b1f-a1ad-6dd5f0e7f16a/266b2199-2278-4461-a692-86d89a9f04e0/6b7e8d16-421f-464a-a6fb-67f0429a8791.png",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
+  "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/fc2af6d5-1abc-4b1f-a1ad-6dd5f0e7f16a/266b2199-2278-4461-a692-86d89a9f04e0/c6ad0821-826a-496b-86ec-0851ccb25370.png",
   "name": "Kota",
   "website": "https://www.kota.io/"
  },
@@ -2480,13 +2498,13 @@
   "website": "https://legora.com/careers"
  },
  "ashby:lemfi": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/339bfd28-df96-4723-b4a3-77b792623586/59e0f26c-507c-4757-81aa-3f46b651fcd0/38c00bfe-0d9e-4058-a076-35038c06b751.png",
   "name": "LemFi",
   "website": "https://lemfi.com/"
  },
  "ashby:lemlist": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/e7e3243e-3df9-476e-91f6-eee99fe234f9/5256b43e-d9b0-4729-b1cb-4d83531cda0c/1dad1eea-78a4-4daf-bea3-677d49b27f37.png",
   "name": "lemlist",
   "website": "https://www.lemlist.com/"
@@ -2587,7 +2605,7 @@
   "website": "http://lindushealth.com"
  },
  "ashby:linear": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-wordmark/3287cc87-df80-4a67-ab05-1a50f6dec2bc/6f220629-4c89-45dd-8390-2064b32f25d0/d0603617-186a-4b5c-b533-a826bf01e45e.png",
   "name": "Linear",
   "website": "https://linear.app/"
@@ -2611,7 +2629,7 @@
   "website": "https://www.lio.ai/"
  },
  "ashby:liqid-lig": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/a8d9eda3-545f-4289-878b-090cc43280f3/cf2d3a68-728a-4fc5-a6c7-43aa42ff3089/22e52490-6c7a-4514-8e64-e75d8027490d.png",
   "name": "LIQID Investments GmbH",
   "website": "https://www.liqid.de/"
@@ -2623,7 +2641,7 @@
   "website": "https://www.lithosquare.com/"
  },
  "ashby:litmus": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/9676a80e-deab-436f-b6de-7eaf4c7081aa/3c5f9123-dfa0-4077-9287-20953537eb3a/c83542e6-1f8c-4570-9a74-b7c6da6bb01c.png",
   "name": "Litmus",
   "website": "https://litmus.io/"
@@ -2770,6 +2788,12 @@
   "name": "Mapbox",
   "website": "https://www.mapbox.com"
  },
+ "ashby:marble": {
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
+  "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/51f5e9fa-773b-4827-a656-7b29f36d2d34/4a751c70-3de5-4efd-895b-25825d40cfed/97bbebfa-2dee-4447-92a2-7c89ac69c4d2.png",
+  "name": "Marble",
+  "website": "https://marble.studio/"
+ },
  "ashby:marloo": {
   "fetchedAt": "2026-11-10T13:52:32.487487+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/1b637968-ddae-4000-89e2-e9c00242640c/164491a0-e8b9-40a9-be3d-5d770c6f55cb/b2827d97-105b-4fab-8d0a-d2d21c86091d.png",
@@ -2813,7 +2837,7 @@
   "website": "https://maze.co/"
  },
  "ashby:melotech": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/d8c1b192-5902-45bd-9f46-e56a3c6e01d3/78710efc-ae18-44ce-a528-ab980ecfd923/8c9dbebd-a5e9-42de-914e-2fe049b0f930.png",
   "name": "Melotech",
   "website": "https://www.melotech.ai"
@@ -2861,7 +2885,7 @@
   "website": "https://www.mindpeak.ai"
  },
  "ashby:mirelo": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/ee3b8a5c-3dd0-46b5-981d-509a69018a63/168d5dbd-b6d9-49cf-a70b-940b3482edbf/0f8fb0ac-f8a7-4978-a39b-ddabe8b841d2.png",
   "name": "Mirelo AI",
   "website": "https://www.mirelo.ai/"
@@ -3254,7 +3278,7 @@
   "website": "https://omaze.company"
  },
  "ashby:omegga": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/70366cc2-1cc3-4304-8d1b-bcd93ae03cda/433242fa-be92-42e0-85ce-888577c2102a/0aa94911-f606-417c-827b-9223570421de.png",
   "name": "Omegga",
   "website": "https://omegga.com"
@@ -3278,7 +3302,7 @@
   "website": "https://www.oneleet.com/"
  },
  "ashby:onhires": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/569cc6b3-476c-46a3-9bea-e1d385ef2237/5a43b2b7-6d67-40a5-b6a0-7a758d54ccb1/008ec595-0fa9-4a99-9a45-055266305deb.png",
   "name": "OnHires",
   "website": "https://www.onhires.com"
@@ -3367,7 +3391,7 @@
   "website": "https://oxa.tech/"
  },
  "ashby:oyster": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/8807c794-83d9-4713-8b58-dc61a70ee77e/650b0b43-79ff-45bc-bc4b-3c7beac08344/814f2eba-c1fb-4fee-85b3-9dbea8f91da2.png",
   "name": "Oyster",
   "website": "https://www.oysterhr.com/"
@@ -3497,7 +3521,7 @@
   "website": "https://www.pennylane.com/fr/carrieres"
  },
  "ashby:percona": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/620f4e48-57f6-4a0b-b36d-40bda831dbad/391767d5-9c14-43dd-861d-a10b93d291ca/03640b0d-f1cf-4f1b-8a8c-9517e6093cc7.png",
   "name": "Percona",
   "website": "https://www.percona.com/"
@@ -3587,7 +3611,7 @@
   "website": "https://platformed.com/"
  },
  "ashby:playson": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/096be22c-a56d-4f1f-a5fd-f07d907f5f0b/312884e1-0e7b-4d6b-927d-2cbecc531669/828c48c9-ea1e-4cf4-aa06-416745c93ef0.png",
   "name": "Playson",
   "website": "https://playson.com/"
@@ -3724,7 +3748,7 @@
   "website": "https://www.tryprofound.com/"
  },
  "ashby:progress-partners": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/93cbd051-f67d-42a0-81f4-c5bb1ce8f7e7/5ff0de2c-674d-41d4-b4e7-b5575853fa94/3214df05-d86a-4c96-a33f-e8c0bce8e349.png",
   "name": "Progress Partners",
   "website": "https://progresspartners.net/"
@@ -3766,7 +3790,7 @@
   "website": "https://www.proximafusion.com/"
  },
  "ashby:qdrant.tech": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/aef84f01-1856-4100-bac0-1072166d5fff/34a65861-8ab6-4c1b-86a6-c48e711f4819/00173078-20fd-4591-8c5c-8cb6bf026377.png",
   "name": "Qdrant",
   "website": "https://qdrant.tech/"
@@ -4000,7 +4024,7 @@
   "website": "https://reson8.dev/"
  },
  "ashby:restream": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/bb35e361-db8c-437d-ad73-7a190ef833db/792b75e5-610d-46ec-ba9f-0d109167bcc6/5b8aca2a-22fe-4c61-918f-3a2cac070e48.png",
   "name": "Restream",
   "website": "https://restream.io/"
@@ -4018,7 +4042,7 @@
   "website": "https://revenuebase.ai"
  },
  "ashby:revenuecat": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/e837fc34-cfaa-421b-af50-19f4cce80419/ad78db14-ed2a-4efd-a0be-08628a69f28a/20e649c4-1d97-4734-b817-ce47aeb22ece.png",
   "name": "RevenueCat",
   "website": "https://www.revenuecat.com/"
@@ -4088,7 +4112,7 @@
   "website": "https://rogo.com/"
  },
  "ashby:rohlik": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-wordmark/c065f3d3-2f2f-448d-be58-f704cb0bc1de/95086aa5-e7bc-4dae-905b-fdc8a3900c48/e76e7bcb-7165-4170-8a0c-0fa3c2a9b4d9.png",
   "name": "Rohlik",
   "website": "https://www.rohlik.group/"
@@ -4106,7 +4130,7 @@
   "website": "https://www.rootglobal.io/"
  },
  "ashby:ruby-labs": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/49307af8-ad4e-48bf-ab90-4953176fd044/93a78a8a-fa7c-4e23-a4c7-ae34afbe212e/3b3e8c4d-b62e-4e57-888f-647f528d7ad2.png",
   "name": "Ruby Labs",
   "website": "https://rubylabs.com/"
@@ -4124,7 +4148,7 @@
   "website": "https://runwayml.com/"
  },
  "ashby:rwazi": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/c67ba5d6-da86-4fbc-91f3-d10a9bdd5032/0e0ebf10-1557-4cec-ad1a-943a215b1196/8f737fa6-44bd-4f16-844a-f04fde63ed12.png",
   "name": "Rwazi, Inc.",
   "website": "https://rwazi.com"
@@ -4153,7 +4177,7 @@
   "website": "https://www.trysalient.com/"
  },
  "ashby:salmon-group": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/e57ae5d5-95d6-4f48-a057-3daf90efa695/927e3e3a-e637-4a1b-a948-a1e24f08dcf1/accd8491-155b-400c-a6eb-bfc0ae23e809.png",
   "name": "Salmon Group",
   "website": "https://salmon.group/"
@@ -4243,13 +4267,13 @@
   "website": "https://scan.com/"
  },
  "ashby:scarlet": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/290becd9-e4b6-4e1f-bbba-1386593dbedb/38d01fa4-ab69-4a11-8646-0e8766815c9d/734f24b3-d379-4399-a59c-115eebb939d9.png",
   "name": "Scarlet",
   "website": "https://www.scarlet.cc/"
  },
  "ashby:scoreplay": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/20629cca-e178-4560-a5ad-96147b476592/0786d003-4a91-4b54-b862-2be330f7cc13/a67dfcf8-0f84-420b-904d-615b170030aa.png",
   "name": "ScorePlay",
   "website": "https://www.scoreplay.io/"
@@ -4380,7 +4404,7 @@
   "website": "https://sibill.com/"
  },
  "ashby:siena": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/2dbfc236-5c7c-4a85-95e0-942e757542ee/a38d9aca-da31-401a-859a-f9c30f625d06/efd0ce09-5b24-4286-a04c-6d7dab9bd19d.png",
   "name": "Siena AI",
   "website": "https://www.siena.cx"
@@ -4398,7 +4422,7 @@
   "website": "https://signal-ai.com/"
  },
  "ashby:signoz": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/2f1f7a19-9719-437c-902f-861cf9096134/fcf65159-ffdc-40fa-9a2f-4b400b3d1493/d51eab50-af4c-4a66-808c-efee755b61e9.png",
   "name": "SigNoz",
   "website": "https://signoz.io"
@@ -4428,7 +4452,7 @@
   "website": "https://skal.ar/"
  },
  "ashby:skelar": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/586ac3cb-f234-40cf-96fd-3daae8c41309/5374eced-e807-4c5c-ae3f-d81383e7dc60/7177cc85-ba09-4be5-88b4-5e9c7f0f62e9.png",
   "name": "SKELAR",
   "website": "https://www.skelar.tech"
@@ -4494,7 +4518,7 @@
   "website": "https://solana.org/"
  },
  "ashby:solidgate": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/0556c563-f54c-471d-9c11-9ff8fad21f2d/38f4f47b-ecf9-452e-916b-40aff631c358/952c289b-7d4f-4ed5-a8ec-a9c26f0dd067.png",
   "name": "Solidgate",
   "website": "https://solidgate.com/"
@@ -4558,6 +4582,12 @@
   "name": "South Geeks",
   "website": "https://www.southgeeks.com/"
  },
+ "ashby:spaak": {
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
+  "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/cb3b2722-9f0f-4321-b22f-5760dc6288bf/abffbafb-6157-49e3-9cfd-de53618cbfa4/26c0422a-4f2a-47b5-ba98-4b458760396c.png",
+  "name": "Spaak Technologies",
+  "website": "https://spaak.ai/"
+ },
  "ashby:space44": {
   "fetchedAt": "2026-11-09T14:23:56.871595+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/2c8687d3-aa63-4757-a5ce-65fa1d47abc4/15406dfe-f06d-4ad5-a44e-aa8f5b8e70a5/dc3bc0a1-fbf7-42f0-aa3e-738e099eb8fe.png",
@@ -4601,7 +4631,7 @@
   "website": "https://www.spiraldb.com"
  },
  "ashby:splitmetrics": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/a32f94c6-3b6b-4388-a48b-276201797081/530f2a2a-b4b8-4d0e-a348-77d6653c4ef4/55381791-ebed-452e-a267-dec66dc2223a.png",
   "name": "SplitMetrics",
   "website": "https://splitmetrics.com/"
@@ -4691,7 +4721,7 @@
   "website": "https://sunriserobotics.co/"
  },
  "ashby:supabase": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/7e5b88a8-0d79-4402-9ab8-3b8efa158966/524a0a49-dcc6-42e9-88a4-07178ef53946/0f376189-8354-41c1-83e5-05c6ab93a9c0.png",
   "name": "Supabase",
   "website": "https://supabase.com/"
@@ -4934,7 +4964,7 @@
   "website": "https://tilt.com/"
  },
  "ashby:toogeza": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "Toogeza"
  },
  "ashby:toogoodtogo": {
@@ -5007,7 +5037,7 @@
   "website": "https://truelayer.com/"
  },
  "ashby:trust-wallet": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/6bf7f486-9095-4244-87a0-5337f0f9ffc1/8d559b2f-f8b5-47b8-8296-47a86fc4b7fd/7f3e020d-5156-4948-be3b-a42bd94d1862.png",
   "name": "Trust Wallet",
   "website": "https://trustwallet.com/"
@@ -5133,7 +5163,7 @@
   "website": "https://vanta.com"
  },
  "ashby:vclusterlabs": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/1c7f47f5-de2b-48ba-822c-95cce17c8fa5/83ddc9e8-c928-4146-8374-ab7b6c6dde9d/d743ffcd-854e-4dce-8b43-ca59861cc3f9.png",
   "name": "vCluster Labs",
   "website": "https://www.vcluster.com/"
@@ -5310,7 +5340,7 @@
   "website": "https://www.wetravel.com/"
  },
  "ashby:whetstoneresearch": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/76cc92e3-bcdb-4f03-bf71-209def45b76f/84f3fa91-bb13-440f-acfa-11e68d530ce1/a45b126e-e013-4614-b812-7861b5cfb932.png",
   "name": "Whetstone Research",
   "website": "https://whetstone.cc/"
@@ -5441,7 +5471,7 @@
   "website": "https://www.yubo.live"
  },
  "ashby:zapier": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/445b8e3d-921a-4001-9ef9-fee6982cf7af/898ad906-eb78-4e80-9f38-515de19ca3c5/3e016272-20e4-4eb7-ad00-511b35cdbf39.png",
   "name": "Zapier",
   "website": "https://zapier.com/"
@@ -5526,7 +5556,7 @@
   "name": "Patriot Software"
  },
  "greenhouse:84674th44metrea9999": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "Metrea"
  },
  "greenhouse:8thlightrebuild": {
@@ -5571,7 +5601,7 @@
   "name": "Addepar"
  },
  "greenhouse:adyen": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "Adyen"
  },
  "greenhouse:aegworldwide": {
@@ -5579,7 +5609,7 @@
   "name": "AEG Worldwide"
  },
  "greenhouse:affinidi": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s3-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/619/900/original/Affinidi_FC_RGB_FA.png?1695824632",
   "name": "Affinidi"
  },
@@ -5592,7 +5622,7 @@
   "name": "AffirmedRx, PBC"
  },
  "greenhouse:agilerobotsse": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s101-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/375/110/original/AR-Trademark-Digital-RGB-Blue.png?1776866293",
   "name": "Agile Robots SE"
  },
@@ -5605,11 +5635,11 @@
   "name": "The AI Education Project"
  },
  "greenhouse:airbnb": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "Airbnb"
  },
  "greenhouse:aircallioinc": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s9-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/507/600/original/dark-logo_3x.png?1782417894",
   "name": "Aircall.io, Inc."
  },
@@ -5671,7 +5701,7 @@
   "name": "Alma"
  },
  "greenhouse:alpaca": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s4-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/709/800/original/01-primary-alpaca-logo.png?1763575446",
   "name": "Alpaca"
  },
@@ -5684,7 +5714,7 @@
   "name": "AlphaSense"
  },
  "greenhouse:alpineeagle": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s101-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/307/010/original/AE_Logo_White.png?1746519842",
   "name": "Alpine Eagle GmbH"
  },
@@ -5705,7 +5735,7 @@
   "name": "Amperon"
  },
  "greenhouse:amplemarket": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s101-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/121/910/original/Logomark_LinkedIn.jpg?1725986081",
   "name": "Amplemarket"
  },
@@ -5725,12 +5755,16 @@
   "fetchedAt": "2026-11-09T14:23:56.871595+00:00",
   "name": "Antora Energy"
  },
+ "greenhouse:anydesk": {
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
+  "name": "AnyDesk"
+ },
  "greenhouse:apadmi": {
   "fetchedAt": "2026-11-09T14:23:56.871595+00:00",
   "name": "Apadmi"
  },
  "greenhouse:apaleo": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s3-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/210/900/original/Logo_for_greenhouse.png?1657265904",
   "name": "Apaleo"
  },
@@ -5779,7 +5813,7 @@
   "name": "Appodeal"
  },
  "greenhouse:aptoslabs": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s5-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/079/300/original/Aptos_wordmark_transparent_BLK.png?1645630131",
   "name": "Aptos"
  },
@@ -5824,11 +5858,11 @@
   "name": "arsys EN"
  },
  "greenhouse:artefact": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "Artefact"
  },
  "greenhouse:arxroboticsgmbh": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s101-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/369/910/original/arx_shield_primary_white.png?1780296706",
   "name": "ARX Robotics GmbH"
  },
@@ -5873,7 +5907,7 @@
   "name": "Atoms"
  },
  "greenhouse:atosssoftwarese": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "ATOSS Software SE"
  },
  "greenhouse:attain": {
@@ -5910,7 +5944,7 @@
   "name": "AutoProff"
  },
  "greenhouse:autoscout24": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s3-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/210/500/original/Logo.png?1711373345",
   "name": "AutoScout24"
  },
@@ -5924,7 +5958,7 @@
   "name": "Avi Medical"
  },
  "greenhouse:awin": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "Awin"
  },
  "greenhouse:axiom": {
@@ -5992,7 +6026,7 @@
   "name": "BearingPoint Ireland"
  },
  "greenhouse:beat81": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "BEAT81"
  },
  "greenhouse:berlinbrands": {
@@ -6040,7 +6074,7 @@
   "name": "Black Duck Software, Inc."
  },
  "greenhouse:blacklane": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "BLACKLANE"
  },
  "greenhouse:blacksky": {
@@ -6084,7 +6118,7 @@
   "name": "Bondora"
  },
  "greenhouse:boosta": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "Boosta"
  },
  "greenhouse:bottomlinetechnologies": {
@@ -6112,7 +6146,7 @@
   "name": "Brave"
  },
  "greenhouse:braze": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/000/001/452/original/Braze_Primary_logo_BLACK-(3).png?1741619600",
   "name": "Braze"
  },
@@ -6129,7 +6163,7 @@
   "name": "Businessolver - Invitation Only Job Board"
  },
  "greenhouse:butternutbox": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s2-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/146/900/original/Logo.png?1568723664",
   "name": "Butternut Box"
  },
@@ -6146,7 +6180,7 @@
   "name": "BVNK"
  },
  "greenhouse:bybit": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s101-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/365/810/original/Screenshot_2026-03-10_at_9.06.02 PM.png?1773162709",
   "name": "Bybit"
  },
@@ -6171,7 +6205,7 @@
   "name": "Canonical"
  },
  "greenhouse:capco": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "Capco"
  },
  "greenhouse:capfigroupe": {
@@ -6179,7 +6213,7 @@
   "name": "CAPFI"
  },
  "greenhouse:capgeminideutschlandgmbh": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s101-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/127/610/original/Invent_Logo_2COL_RGB.png?1665510973",
   "name": "Capgemini Invent"
  },
@@ -6216,7 +6250,7 @@
   "name": "Caribou Financial"
  },
  "greenhouse:caronsale": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s101-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/028/310/original/CarOnSale_Black_Yellow.png?1782719749",
   "name": "CarOnSale"
  },
@@ -6257,7 +6291,7 @@
   "name": "Samlino Group"
  },
  "greenhouse:celonis": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "Celonis"
  },
  "greenhouse:censys": {
@@ -6265,7 +6299,7 @@
   "name": "Censys"
  },
  "greenhouse:chainguard": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s6-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/158/600/original/1password.png?1761860501",
   "name": "Chainguard"
  },
@@ -6370,12 +6404,12 @@
   "name": "‎ConnectWise"
  },
  "greenhouse:consensys": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/000/008/223/original/Metamask-PFP-1024x1024-white_(circle)_1x.png?1790588285",
   "name": "MetaMask"
  },
  "greenhouse:constellrgmbh": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "Constellr GmbH"
  },
  "greenhouse:constructorknowledgelabs": {
@@ -6449,7 +6483,7 @@
   "name": "Culture Amp"
  },
  "greenhouse:customerio": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/000/001/092/original/Brand_site_logo.png?1776707836",
   "name": "Customer.io"
  },
@@ -6462,7 +6496,7 @@
   "name": "Dashlane"
  },
  "greenhouse:databricks": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "Databricks"
  },
  "greenhouse:datacamp": {
@@ -6515,7 +6549,7 @@
   "name": "Defense Unicorns"
  },
  "greenhouse:defuselabs": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "Defuse Labs"
  },
  "greenhouse:delasportbulgaria": {
@@ -6527,7 +6561,7 @@
   "name": "Deliveroo"
  },
  "greenhouse:dept": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "DEPT®"
  },
  "greenhouse:designedconveyorsystems": {
@@ -6559,7 +6593,7 @@
   "name": "Digital Asset"
  },
  "greenhouse:digitalservice": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s101-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/168/010/original/DigitalService_Logo_RGB_(3).png?1678719476",
   "name": "DigitalService GmbH des Bundes"
  },
@@ -6576,12 +6610,12 @@
   "name": "DistantJob"
  },
  "greenhouse:distrokid": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s9-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/077/200/original/dk-grem-wttj_3x_480.png?1749167531",
   "name": "DistroKid"
  },
  "greenhouse:dkbcodefactory": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s3-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/059/100/original/Code_Factory_(240_x_240_px).png?1741247999",
   "name": "DKB Code Factory"
  },
@@ -6635,7 +6669,7 @@
   "name": "Easygo"
  },
  "greenhouse:easyship": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "Easyship"
  },
  "greenhouse:ebury": {
@@ -6719,7 +6753,7 @@
   "name": "Enhesa"
  },
  "greenhouse:enmacc": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s101-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/041/910/original/sign-dark.png?1642441549",
   "name": "enmacc"
  },
@@ -6728,7 +6762,7 @@
   "name": "Ensono"
  },
  "greenhouse:enveritas": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s8-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/063/400/original/enveritas_logotype-2377x486.gif?1741988098",
   "name": "Enveritas"
  },
@@ -6749,7 +6783,7 @@
   "name": "ESW"
  },
  "greenhouse:eucalyptus": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s5-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/339/300/original/Euc_Logo_DarkGreen.png?1671444808",
   "name": "Careers at Eucalyptus"
  },
@@ -6760,6 +6794,10 @@
  "greenhouse:everycure": {
   "fetchedAt": "2026-11-20T14:24:05.757549+00:00",
   "name": "Every Cure"
+ },
+ "greenhouse:evio": {
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
+  "name": "Evio"
  },
  "greenhouse:evoplaygames": {
   "fetchedAt": "2026-11-09T14:23:56.871595+00:00",
@@ -6818,7 +6856,7 @@
   "name": "Fetch"
  },
  "greenhouse:feverup": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s101-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/121/110/original/Fever_Logo_Pos_RGB.jpg?1669286486",
   "name": "FeverUp"
  },
@@ -6847,7 +6885,7 @@
   "name": "Five Rings LLC - Careers"
  },
  "greenhouse:flaconi": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "flaconi"
  },
  "greenhouse:flagshippioneeringinc": {
@@ -6875,7 +6913,7 @@
   "name": "Flickr"
  },
  "greenhouse:flix": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "Flix"
  },
  "greenhouse:flodesk": {
@@ -6984,7 +7022,7 @@
   "name": "General Atlantic"
  },
  "greenhouse:geotab": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s8-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/096/700/original/geotab-logofull-colour-rgb.jpg?1713210167",
   "name": "Geotab"
  },
@@ -7078,7 +7116,7 @@
   "name": "Develocity"
  },
  "greenhouse:grafanalabs": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s4-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/744/400/original/GrafanaLabs_Logo.png?1772554471",
   "name": "Grafana Labs"
  },
@@ -7172,11 +7210,11 @@
   "name": "HeliosX"
  },
  "greenhouse:hellofresh": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "HelloFresh"
  },
  "greenhouse:helsing": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "Helsing"
  },
  "greenhouse:hereio": {
@@ -7196,7 +7234,7 @@
   "name": "HiddenLayer"
  },
  "greenhouse:hive": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "Hive"
  },
  "greenhouse:holderconstruction": {
@@ -7252,7 +7290,7 @@
   "name": "HR Wallingford"
  },
  "greenhouse:hubspotjobs": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "HubSpot"
  },
  "greenhouse:hudl": {
@@ -7284,7 +7322,7 @@
   "name": "iCapital"
  },
  "greenhouse:idnow": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s101-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/260/410/original/IDnow_logo_RGB_on_dark.png?1788269463",
   "name": "IDnow"
  },
@@ -7389,12 +7427,12 @@
   "name": "Intrinsic"
  },
  "greenhouse:ionos": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s101-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/192/710/original/LOGO_IONOS_Blue_RGB.png?1697201992",
   "name": "IONOS DE"
  },
  "greenhouse:ionos2": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s101-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/212/710/original/LOGO_IONOS_Blue_RGB.png?1699024747",
   "name": "IONOS EN"
  },
@@ -7468,7 +7506,7 @@
   "name": "Pearl"
  },
  "greenhouse:justmarkets": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s101-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/196/210/original/Blue_logo_long_().jpg?1757614389",
   "name": "JustMarkets"
  },
@@ -7595,7 +7633,7 @@
   "name": "LearnUpon"
  },
  "greenhouse:leasingmarkt": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s3-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/738/700/original/LM_2330x1000_Logo.png?1709908556",
   "name": "LeasingMarkt.de"
  },
@@ -7644,7 +7682,7 @@
   "name": "Lila Sciences"
  },
  "greenhouse:linkedinjobs": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "Talon.One LinkedIn Jobs"
  },
  "greenhouse:lirio": {
@@ -7779,6 +7817,10 @@
   "fetchedAt": "2026-11-09T14:23:56.871595+00:00",
   "name": "Mentimeter"
  },
+ "greenhouse:meruhealth": {
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
+  "name": "Meru Health"
+ },
  "greenhouse:mesh": {
   "fetchedAt": "2026-11-11T13:06:37.058817+00:00",
   "name": "Mesh"
@@ -7841,7 +7883,7 @@
   "name": "Moloco"
  },
  "greenhouse:mongodb": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "MongoDB"
  },
  "greenhouse:moniepoint": {
@@ -7865,7 +7907,7 @@
   "name": "Referrals Only"
  },
  "greenhouse:mozilla": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/000/005/999/original/mozilla-logo.jpg?1715637839",
   "name": "Mozilla"
  },
@@ -7890,7 +7932,7 @@
   "name": "Marshall Wace - Graduate & Associate roles"
  },
  "greenhouse:n26": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "N26"
  },
  "greenhouse:nametag": {
@@ -7906,7 +7948,7 @@
   "name": "Nava PBC"
  },
  "greenhouse:navvis": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s101-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/156/910/original/NavVis_Logo_Digital_All_Blue.png?1789114904",
   "name": "NavVis"
  },
@@ -7919,11 +7961,11 @@
   "name": "Nearform"
  },
  "greenhouse:nebius": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "Nebius"
  },
  "greenhouse:neo4j": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "Neo4j"
  },
  "greenhouse:neptunenorth": {
@@ -8007,7 +8049,7 @@
   "name": "NT Concepts"
  },
  "greenhouse:nuitee": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s101-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/373/910/original/NUITEE-LOGO-BLACK_(4).png?1772450247",
   "name": "Nuitée"
  },
@@ -8048,9 +8090,13 @@
   "name": "Okta"
  },
  "greenhouse:okx": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s3-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/153/100/original/OKX_Logo.png?1642497911",
   "name": "OKX"
+ },
+ "greenhouse:olipop": {
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
+  "name": "OLIPOP"
  },
  "greenhouse:oliver": {
   "fetchedAt": "2026-11-10T13:52:32.487487+00:00",
@@ -8103,7 +8149,7 @@
   "name": "OpenSesame"
  },
  "greenhouse:opentable": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s2-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/418/700/original/Logo_-_Vertical_-_Black_Type_(3).jpg?1711044265",
   "name": "OpenTable"
  },
@@ -8124,7 +8170,7 @@
   "name": "Orbisk"
  },
  "greenhouse:orcristtechnologies": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s101-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/359/910/original/Orcrist_light.png?1789657035",
   "name": "Orcrist Technologies"
  },
@@ -8169,7 +8215,7 @@
   "name": "Paloma Health"
  },
  "greenhouse:pandadoc": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/000/009/707/original/02-pd-logo_onwhite.png?1501091044",
   "name": "PandaDoc"
  },
@@ -8203,7 +8249,7 @@
   "name": "Patriot Growth Insurance Services, LLC"
  },
  "greenhouse:payhawkio": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s101-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/006/310/original/Payhawk-logo.png?1761051334",
   "name": "Payhawk"
  },
@@ -8281,7 +8327,7 @@
   "name": "Pinterest"
  },
  "greenhouse:planetlabs": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/000/001/526/original/Planet_logo_RGB.jpg?1605629176",
   "name": "Planet"
  },
@@ -8374,7 +8420,7 @@
   "name": "project44"
  },
  "greenhouse:projectaservicesgmbhcokg": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "A11"
  },
  "greenhouse:prolific": {
@@ -8426,7 +8472,7 @@
   "name": "Quest Defense Systems & Solutions, Inc."
  },
  "greenhouse:quince": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s8-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/301/200/original/Quince_Logo_Black_(3).png?1790775966",
   "name": "Quince"
  },
@@ -8451,7 +8497,7 @@
   "name": "Radix Trading University Job Board"
  },
  "greenhouse:raisin": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s101-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/348/510/original/Raisin_Logo_Blue_RGB_v3.png?1770915340",
   "name": "Raisin"
  },
@@ -8468,7 +8514,7 @@
   "name": "Reachdesk Ltd"
  },
  "greenhouse:readdle70": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "Readdle"
  },
  "greenhouse:rebtel": {
@@ -8520,7 +8566,7 @@
   "name": "Remote People"
  },
  "greenhouse:remotewoman": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s2-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/401/013/500/original/Platformsh_logo_black_2x.png?1654509056",
   "name": "Upsun (via Remote Woman)"
  },
@@ -8537,7 +8583,7 @@
   "name": "Restaurant Supply"
  },
  "greenhouse:revolutionmedicines": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "Revolution Medicines"
  },
  "greenhouse:ridgeline": {
@@ -8649,7 +8695,7 @@
   "name": "Rush Street Interactive"
  },
  "greenhouse:saasgroup": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s101-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/080/510/original/saas-group-greenhouse.png?1712921635",
   "name": "saas.group"
  },
@@ -8686,7 +8732,7 @@
   "name": "Scale AI"
  },
  "greenhouse:scbitdefendersrl": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "Bitdefender"
  },
  "greenhouse:schonfeld": {
@@ -8710,7 +8756,7 @@
   "name": "Scout Motors"
  },
  "greenhouse:secretariatadvisorsllc": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s9-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/065/300/original/Secretariat-Logo.-Mark-ONLY-RGB.png?1752687069",
   "name": "Secretariat"
  },
@@ -8747,7 +8793,7 @@
   "name": "Sezzle"
  },
  "greenhouse:sfweb": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "Second Foundation (web)"
  },
  "greenhouse:shifttechnology": {
@@ -8807,7 +8853,7 @@
   "name": "Sixfold"
  },
  "greenhouse:skdse": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "STARK"
  },
  "greenhouse:skyepointdecisionsinc": {
@@ -8835,7 +8881,7 @@
   "name": "Soho House & Co."
  },
  "greenhouse:solarisbank": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s2-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/249/400/original/Solaris_LogoLockup_RGB_Sun_SpaceBlue.png?1658819799",
   "name": "Solaris"
  },
@@ -8852,7 +8898,7 @@
   "name": "PlayStation Global"
  },
  "greenhouse:sonymusicentertainment": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s2-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/401/144/300/original/SM_Primary_RedandBlack_RGB_Logo_Small.jpg?1746468595",
   "name": "Sony Music Global Job Board"
  },
@@ -8872,6 +8918,10 @@
   "fetchedAt": "2026-11-09T14:23:56.871595+00:00",
   "name": "Sourcegraph"
  },
+ "greenhouse:spacexglobal": {
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
+  "name": "SpaceX_Global"
+ },
  "greenhouse:sparetech": {
   "fetchedAt": "2026-11-13T13:29:03.098107+00:00",
   "name": "SPARETECH"
@@ -8889,7 +8939,7 @@
   "name": "Socialpoint"
  },
  "greenhouse:speechify": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s4-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/106/600/original/avatar_twitter.jpg?1734212369",
   "name": "Speechify"
  },
@@ -8910,12 +8960,12 @@
   "name": "Splitero"
  },
  "greenhouse:sportygroup": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s101-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/346/210/original/sportylogo.png?1768474368",
   "name": "Sporty Group"
  },
  "greenhouse:spotme": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "SpotMe"
  },
  "greenhouse:sproutsocial": {
@@ -8931,7 +8981,7 @@
   "name": "Bolt.new"
  },
  "greenhouse:staffbase": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "Staffbase"
  },
  "greenhouse:starburst": {
@@ -8959,7 +9009,7 @@
   "name": "Strike"
  },
  "greenhouse:stripe": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "Stripe"
  },
  "greenhouse:summitonevanderbilt": {
@@ -8971,7 +9021,7 @@
   "name": "Summ.link BV"
  },
  "greenhouse:sumup": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "SumUp"
  },
  "greenhouse:sunriseunitedstatesinc": {
@@ -8983,7 +9033,7 @@
   "name": "Super Technologies"
  },
  "greenhouse:superchat": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s101-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/051/510/original/superchat-waba-logo-large.png?1679392623",
   "name": "Superchat"
  },
@@ -9004,7 +9054,7 @@
   "name": "Swayable"
  },
  "greenhouse:swordhealth": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "Sword"
  },
  "greenhouse:synack": {
@@ -9109,11 +9159,11 @@
   "name": "The Orchard"
  },
  "greenhouse:thequalitygroupgmbh1": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "The Quality Group GmbH"
  },
  "greenhouse:thequalitygroupgmbh2": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "The Quality Group"
  },
  "greenhouse:thetradedesk": {
@@ -9125,7 +9175,7 @@
   "name": "THG Ingenuity"
  },
  "greenhouse:think-cell": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "think-cell"
  },
  "greenhouse:thirdbridge": {
@@ -9153,7 +9203,7 @@
   "name": "Tigera"
  },
  "greenhouse:timeleft": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "Timeleft"
  },
  "greenhouse:tines": {
@@ -9197,7 +9247,7 @@
   "name": "Tripadvisor"
  },
  "greenhouse:tripledotstudios": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "Tripledot Studios"
  },
  "greenhouse:trivelta": {
@@ -9213,7 +9263,7 @@
   "name": "Trumid"
  },
  "greenhouse:tulip": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "Tulip Interfaces"
  },
  "greenhouse:turbineone": {
@@ -9257,7 +9307,7 @@
   "name": "Unchained Labs"
  },
  "greenhouse:unframe": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s101-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/278/610/original/Favicon.png?1741795378",
   "name": "Unframe"
  },
@@ -9319,7 +9369,7 @@
   "name": "Verkada"
  },
  "greenhouse:verve": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s2-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/069/900/original/verve-logo_2x.png?1778089890",
   "name": "Verve"
  },
@@ -9328,7 +9378,7 @@
   "name": "Vestwell"
  },
  "greenhouse:via": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "Via"
  },
  "greenhouse:virginactivelimited": {
@@ -9372,7 +9422,7 @@
   "name": "Wargaming"
  },
  "greenhouse:waymo": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "Waymo"
  },
  "greenhouse:webchartnow": {
@@ -9400,16 +9450,16 @@
   "name": "Wireless Logic"
  },
  "greenhouse:wolt": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/000/017/527/original/CRM_option_10-Wolt_RGB_logo_Pill.png?1746789880",
   "name": "Wolt - English"
  },
  "greenhouse:wongdoody": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
-  "name": "WongDoody"
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
+  "name": "wongdoody"
  },
  "greenhouse:wooga": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/000/001/186/original/Wooga_Logo_Big.png?1793375055",
   "name": "Wooga"
  },
@@ -9434,11 +9484,11 @@
   "name": "WPP"
  },
  "greenhouse:wppmedia": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "WPP Media"
  },
  "greenhouse:wrike": {
-  "fetchedAt": "2026-11-01T11:09:25.251145+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s5-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/249/300/original/We_are_hiring_images_-__Klaxoon___Wrike_3_(2).png?1791180163",
   "name": "Wrike"
  },
@@ -9476,7 +9526,7 @@
   "name": "Xometry"
  },
  "greenhouse:xometryeurope": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s7-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/255/300/original/Logo_White_1200x630.png?1689686620",
   "name": "Xometry Europe"
  },
@@ -9505,7 +9555,7 @@
   "name": "YLD"
  },
  "greenhouse:yubico": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s9-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/348/800/original/Logo-200X200.png?1770158617",
   "name": "Yubico Inc."
  },
