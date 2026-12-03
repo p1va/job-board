@@ -1575,6 +1575,12 @@
   "name": "Fireworks",
   "website": "https://fireworks.ai/"
  },
+ "ashby:flagstone": {
+  "fetchedAt": "2026-12-03T05:22:49.976532+00:00",
+  "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/b25f3427-00f6-4c95-bfc6-f82c746904d9/507f9178-9b6d-4531-9360-ea6f076178de/33d0e370-cb89-49da-b8c0-e2b366b5a63b.png",
+  "name": "Flagstone",
+  "website": "https://www.flagstoneim.com/"
+ },
  "ashby:fleek": {
   "fetchedAt": "2026-11-23T16:19:59.936244+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/0f03b313-af36-4ca3-930a-d6a7832d6bd1/c235aa79-7e03-476a-9785-ea505de4400b/b9b50ee8-0448-4d96-81ce-9f00b3cf4749.png",
@@ -5370,7 +5376,7 @@
   "website": "https://www.wincent.com/careers/#open-roles"
  },
  "ashby:wonderful": {
-  "fetchedAt": "2026-11-02T13:31:20.478581+00:00",
+  "fetchedAt": "2026-12-03T05:22:49.976532+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/b824716b-13f1-47bb-b00a-05ee4aa4646b/16167430-cbac-4146-8b65-74f4fdfa29ad/0239233b-e7b6-401d-ba7f-276bdabfaee0.png",
   "name": "Wonderful",
   "website": "https://www.wonderful.ai/"
@@ -6998,7 +7004,7 @@
   "name": "Galaxy"
  },
  "greenhouse:gallup": {
-  "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
+  "fetchedAt": "2026-12-03T05:22:49.976532+00:00",
   "name": "Gallup"
  },
  "greenhouse:gametimeunited": {
@@ -7020,6 +7026,10 @@
  "greenhouse:generalatlantic": {
   "fetchedAt": "2026-11-11T13:06:37.058817+00:00",
   "name": "General Atlantic"
+ },
+ "greenhouse:geniussports": {
+  "fetchedAt": "2026-12-03T05:22:49.976532+00:00",
+  "name": "Genius Sports"
  },
  "greenhouse:geotab": {
   "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
@@ -7074,6 +7084,10 @@
  "greenhouse:gofasti": {
   "fetchedAt": "2026-11-09T11:36:40.531307+00:00",
   "name": "GoFasti"
+ },
+ "greenhouse:gofundme": {
+  "fetchedAt": "2026-12-03T05:22:49.976532+00:00",
+  "name": "GoFundMe"
  },
  "greenhouse:gomotive": {
   "fetchedAt": "2026-11-11T13:06:37.058817+00:00",
@@ -7144,6 +7158,10 @@
  "greenhouse:groupon": {
   "fetchedAt": "2026-11-11T13:06:37.058817+00:00",
   "name": "Groupon"
+ },
+ "greenhouse:grovecollaborative": {
+  "fetchedAt": "2026-12-03T05:22:49.976532+00:00",
+  "name": "Grove Collaborative"
  },
  "greenhouse:grover": {
   "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
@@ -9065,6 +9083,10 @@
   "fetchedAt": "2026-11-09T14:23:56.871595+00:00",
   "name": "STR"
  },
+ "greenhouse:tactacam": {
+  "fetchedAt": "2026-12-03T05:22:49.976532+00:00",
+  "name": "Tactacam"
+ },
  "greenhouse:talkdesk2": {
   "fetchedAt": "2026-11-09T11:36:40.531307+00:00",
   "name": "Talkdesk"
@@ -9209,6 +9231,10 @@
  "greenhouse:tines": {
   "fetchedAt": "2026-11-11T13:06:37.058817+00:00",
   "name": "Tines"
+ },
+ "greenhouse:tmc": {
+  "fetchedAt": "2026-12-03T05:22:49.976532+00:00",
+  "name": "The Movement Cooperative"
  },
  "greenhouse:toast": {
   "fetchedAt": "2026-11-09T07:28:28.413241+00:00",
