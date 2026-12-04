@@ -2377,6 +2377,12 @@
   "name": "Knowunity GmbH",
   "website": "https://www.knowunity.ai"
  },
+ "ashby:kog": {
+  "fetchedAt": "2026-12-04T06:20:34.974055+00:00",
+  "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/b5fcf486-5812-4be8-ab1a-5c9fee45f3dd/56afb2fc-c75a-4e1a-8f12-c688e18e5b8c/494e00fd-608c-4374-b631-9a3da5c52efa.png",
+  "name": "Kog",
+  "website": "https://www.kog.ai/"
+ },
  "ashby:kombo": {
   "fetchedAt": "2026-11-25T15:58:58.967638+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/47b4cf78-7cd8-4eb2-90cc-40688049f4a7/eb855f26-0dd1-4f00-bde0-6392e9779cf2/a39787f4-1463-4b94-950e-3293b502ff27.png",
@@ -3217,6 +3223,12 @@
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/87cfcf18-2552-430d-ba00-beee6928a32c/01461b45-c7e4-467c-a3a9-83ce0e1b93b8/6082f78a-62d9-48fb-a863-dd20d6033259.png",
   "name": "Northflank",
   "website": "https://northflank.com/"
+ },
+ "ashby:nory": {
+  "fetchedAt": "2026-12-04T06:20:34.974055+00:00",
+  "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/891b8e07-84fa-4780-a8b3-0519f86b88d1/62285e9b-496a-400e-a58e-8f81e587ca13/0db46bbc-f0af-4e1c-ae3c-8fda0983e7ad.png",
+  "name": "Nory",
+  "website": "https://nory.ai/"
  },
  "ashby:notabene": {
   "fetchedAt": "2026-11-10T13:52:32.487487+00:00",
@@ -6638,6 +6650,10 @@
   "logoUrl": "https://s3-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/168/500/original/Untitled_design.png?1719931483",
   "name": "DoiT"
  },
+ "greenhouse:donorschoose": {
+  "fetchedAt": "2026-12-04T06:20:34.974055+00:00",
+  "name": "DonorsChoose"
+ },
  "greenhouse:droidsonroids": {
   "fetchedAt": "2026-11-09T11:36:40.531307+00:00",
   "name": "Droids On Roids"
@@ -7030,6 +7046,10 @@
  "greenhouse:geniussports": {
   "fetchedAt": "2026-12-03T05:22:49.976532+00:00",
   "name": "Genius Sports"
+ },
+ "greenhouse:geocgi": {
+  "fetchedAt": "2026-12-04T06:20:34.974055+00:00",
+  "name": "Geospatial Consulting Group International (geocgi)"
  },
  "greenhouse:geotab": {
   "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
@@ -7622,6 +7642,10 @@
   "fetchedAt": "2026-11-11T13:06:37.058817+00:00",
   "name": "Ladder"
  },
+ "greenhouse:landor": {
+  "fetchedAt": "2026-12-04T06:20:34.974055+00:00",
+  "name": "Landor"
+ },
  "greenhouse:langanengineeringandenvironmentalservicesllc": {
   "fetchedAt": "2026-11-09T14:23:56.871595+00:00",
   "name": "Langan Engineering & Environmental Services"
@@ -7993,6 +8017,10 @@
  "greenhouse:nerostechnologies": {
   "fetchedAt": "2026-11-10T13:52:32.487487+00:00",
   "name": "Neros Technologies"
+ },
+ "greenhouse:netcraft": {
+  "fetchedAt": "2026-12-04T06:20:34.974055+00:00",
+  "name": "Netcraft"
  },
  "greenhouse:netlify": {
   "fetchedAt": "2026-11-11T13:06:37.058817+00:00",
@@ -8441,6 +8469,10 @@
   "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "name": "A11"
  },
+ "greenhouse:prokidney": {
+  "fetchedAt": "2026-12-04T06:20:34.974055+00:00",
+  "name": "ProKidney"
+ },
  "greenhouse:prolific": {
   "fetchedAt": "2026-11-09T07:28:28.413241+00:00",
   "name": "Prolific"
@@ -8484,6 +8516,10 @@
  "greenhouse:quberesearchandtechnologies": {
   "fetchedAt": "2026-11-09T07:28:28.413241+00:00",
   "name": "Qube Research & Technologies"
+ },
+ "greenhouse:queracomputinginc": {
+  "fetchedAt": "2026-12-04T06:20:34.974055+00:00",
+  "name": "QuEra Computing, Inc."
  },
  "greenhouse:questdefensesystemssolutionsinc": {
   "fetchedAt": "2026-11-09T07:28:28.413241+00:00",
@@ -9365,6 +9401,14 @@
  "greenhouse:vatnsystems": {
   "fetchedAt": "2026-11-11T13:06:37.058817+00:00",
   "name": "Vatn Systems"
+ },
+ "greenhouse:vaxcyte": {
+  "fetchedAt": "2026-12-04T06:20:34.974055+00:00",
+  "name": "Vaxcyte"
+ },
+ "greenhouse:vectara": {
+  "fetchedAt": "2026-12-04T06:20:34.974055+00:00",
+  "name": "Vectara"
  },
  "greenhouse:veeamsoftware": {
   "fetchedAt": "2026-11-09T07:28:28.413241+00:00",
