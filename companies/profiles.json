@@ -567,6 +567,12 @@
   "name": "Billie",
   "website": "https://www.billie.io/"
  },
+ "ashby:binalyze": {
+  "fetchedAt": "2026-12-05T14:42:55.253353+00:00",
+  "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/2de35798-eaa0-40a0-aa54-2adb1fe38726/9f5b1aad-093a-4845-8a73-a3f358dfb444/576ef38e-fd4a-4793-bd74-44ed0c9a3bba.png",
+  "name": "Binalyze",
+  "website": "https://www.binalyze.com/"
+ },
  "ashby:bio": {
   "fetchedAt": "2026-11-09T11:36:40.531307+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/130bbf77-c1a9-476f-b2c1-48d5226f3b49/10ca59f6-b305-4949-bb88-43a30ed5c667/d90bafdf-b0dc-4568-9133-60a2b11328c0.png",
@@ -2991,6 +2997,12 @@
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-wordmark/0455bac6-2e1f-4caf-bba6-ed497aec1b3b/36022622-cff1-444b-a2e1-0fe1043dcacd/ee673f86-ccea-4521-9a4f-de4929fedc1f.png",
   "name": "Moxie",
   "website": "https://www.joinmoxie.com"
+ },
+ "ashby:mubi": {
+  "fetchedAt": "2026-12-05T14:42:55.253353+00:00",
+  "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/e99118da-eb7b-4565-ae16-7bd7a0120563/87a2ab50-f0d9-4e04-9a09-a09efc1a4a5b/757bc301-157f-4804-be63-d5e5beeeec5f.png",
+  "name": "MUBI",
+  "website": "https://mubi.com/jobs"
  },
  "ashby:mubit": {
   "fetchedAt": "2026-11-10T13:52:32.487487+00:00",
@@ -5610,6 +5622,10 @@
   "fetchedAt": "2026-11-10T13:52:32.487487+00:00",
   "name": "accesso"
  },
+ "greenhouse:accuweather": {
+  "fetchedAt": "2026-12-05T14:42:55.253353+00:00",
+  "name": "AccuWeather Careers"
+ },
  "greenhouse:acilearning": {
   "fetchedAt": "2026-11-25T15:58:58.967638+00:00",
   "name": "ACI Learning"
@@ -5722,6 +5738,10 @@
   "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s4-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/709/800/original/01-primary-alpaca-logo.png?1763575446",
   "name": "Alpaca"
+ },
+ "greenhouse:alpega": {
+  "fetchedAt": "2026-12-05T14:42:55.253353+00:00",
+  "name": "Alpega"
  },
  "greenhouse:alphafmcroles": {
   "fetchedAt": "2026-11-09T11:36:40.531307+00:00",
@@ -5891,6 +5911,10 @@
  "greenhouse:asg": {
   "fetchedAt": "2026-11-09T14:23:56.871595+00:00",
   "name": "ASG"
+ },
+ "greenhouse:asgjobs": {
+  "fetchedAt": "2026-12-05T14:42:55.253353+00:00",
+  "name": "-ASG-"
  },
  "greenhouse:asm": {
   "fetchedAt": "2026-11-09T07:28:28.413241+00:00",
@@ -6316,6 +6340,10 @@
   "fetchedAt": "2026-11-09T14:23:56.871595+00:00",
   "name": "Censys"
  },
+ "greenhouse:centralreach": {
+  "fetchedAt": "2026-12-05T14:42:55.253353+00:00",
+  "name": "CentralReach"
+ },
  "greenhouse:chainguard": {
   "fetchedAt": "2026-12-02T00:14:06.071871+00:00",
   "logoUrl": "https://s6-recruiting.cdn.greenhouse.io/external_greenhouse_job_boards/logos/400/158/600/original/1password.png?1761860501",
@@ -6404,6 +6432,10 @@
  "greenhouse:colovore": {
   "fetchedAt": "2026-11-11T13:06:37.058817+00:00",
   "name": "Colovore"
+ },
+ "greenhouse:comfrt": {
+  "fetchedAt": "2026-12-05T14:42:55.253353+00:00",
+  "name": "Comfrt"
  },
  "greenhouse:commercetools": {
   "fetchedAt": "2026-11-09T07:28:28.413241+00:00",
@@ -6985,6 +7017,10 @@
  "greenhouse:fosphamarketing": {
   "fetchedAt": "2026-11-09T11:36:40.531307+00:00",
   "name": "Fospha"
+ },
+ "greenhouse:found": {
+  "fetchedAt": "2026-12-05T14:42:55.253353+00:00",
+  "name": "Found"
  },
  "greenhouse:foundry": {
   "fetchedAt": "2026-11-01T10:46:34.899209+00:00",
@@ -7906,6 +7942,10 @@
  "greenhouse:mobiik": {
   "fetchedAt": "2026-11-11T13:06:37.058817+00:00",
   "name": "Mobiik"
+ },
+ "greenhouse:modenaallergyasthma": {
+  "fetchedAt": "2026-12-05T14:42:55.253353+00:00",
+  "name": "Modena Allergy + Asthma"
  },
  "greenhouse:modulrfinance": {
   "fetchedAt": "2026-11-11T13:06:37.058817+00:00",
