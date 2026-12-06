@@ -2860,6 +2860,12 @@
   "name": "Melotech",
   "website": "https://www.melotech.ai"
  },
+ "ashby:mend-io": {
+  "fetchedAt": "2026-12-06T14:47:17.788679+00:00",
+  "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/4c45b77c-51ab-466c-b6cb-875d98caafc4/547949aa-7fca-4d8b-9092-fda5ff0634fc/6dd6c2c2-effc-4288-a864-a831b3fa8762.png",
+  "name": "Mend.io",
+  "website": "https://www.mend.io/"
+ },
  "ashby:menlosecurity": {
   "fetchedAt": "2026-11-09T11:36:40.531307+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/7a88f106-5475-4896-b430-d28384daeb67/9b7c7127-8890-459d-a861-5b6f3c4729b4/c4debcfc-88cc-454b-8683-45edcb537b8b.png",
