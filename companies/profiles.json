@@ -4811,7 +4811,7 @@
   "website": "https://www.synthesia.io/"
  },
  "ashby:tacto": {
-  "fetchedAt": "2026-10-26T13:42:24.074017+00:00",
+  "fetchedAt": "2026-12-07T17:21:00.563199+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/b5123e49-7e66-4e8e-a544-e4061feee49b/d1a7b86d-67c6-496f-abfa-05d5b655fb6b/4ced916d-b704-456d-90a2-8a4ffc0aae06.png",
   "name": "Tacto",
   "website": "https://www.tacto.ai/"
@@ -5864,6 +5864,10 @@
  "greenhouse:aquaticcapitalmanagement": {
   "fetchedAt": "2026-11-09T11:36:40.531307+00:00",
   "name": "Aquatic Capital Management"
+ },
+ "greenhouse:aquia": {
+  "fetchedAt": "2026-12-07T17:21:00.563199+00:00",
+  "name": "Aquia"
  },
  "greenhouse:arcesiumllc": {
   "fetchedAt": "2026-11-09T11:36:40.531307+00:00",
