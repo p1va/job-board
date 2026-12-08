@@ -1557,6 +1557,12 @@
   "name": "Filigran",
   "website": "https://filigran.io"
  },
+ "ashby:finagra": {
+  "fetchedAt": "2026-12-08T17:04:51.547101+00:00",
+  "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/bdc88ad1-08ce-4a59-895e-0175227b1655/ad99c7eb-09b2-44cc-b3fc-f6136bbcf4c2/8ac19ffe-9d0e-4b02-b339-38474cd15c96.png",
+  "name": "FinAgra",
+  "website": "https://www.finagra.com/"
+ },
  "ashby:finary": {
   "fetchedAt": "2026-11-10T13:52:32.487487+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/47f05124-be47-40a9-804a-67e21a58d257/ffe1f3d8-dc7c-4e59-b2b1-9f69c8e7323f/f9bfb874-3f76-49dc-9cb8-6e4631573812.png",
@@ -2244,7 +2250,7 @@
   "website": "https://www.jackandjill.ai/"
  },
  "ashby:jameda": {
-  "fetchedAt": "2026-10-26T13:42:24.074017+00:00",
+  "fetchedAt": "2026-12-08T17:04:51.547101+00:00",
   "logoUrl": "https://app.ashbyhq.com/api/images/org-theme-logo/ea01b327-cda4-488b-b4b2-78df0c304436/5b786584-e66c-442b-b37b-6a5e9843807e/dc243c99-7699-45b6-a322-573a544f2391.png",
   "name": "Jameda",
   "website": "https://www.jameda.de/"
@@ -6744,6 +6750,10 @@
   "fetchedAt": "2026-11-11T13:06:37.058817+00:00",
   "name": "eClinical Solutions"
  },
+ "greenhouse:ecoatmgazelle": {
+  "fetchedAt": "2026-12-08T17:04:51.547101+00:00",
+  "name": "ecoATM | Gazelle"
+ },
  "greenhouse:ecosio": {
   "fetchedAt": "2026-11-11T13:06:37.058817+00:00",
   "name": "ecosio"
@@ -7425,6 +7435,10 @@
  "greenhouse:imc": {
   "fetchedAt": "2026-11-09T07:28:28.413241+00:00",
   "name": "IMC"
+ },
+ "greenhouse:impact": {
+  "fetchedAt": "2026-12-08T17:04:51.547101+00:00",
+  "name": "impact.com"
  },
  "greenhouse:inbank": {
   "fetchedAt": "2026-11-11T13:06:37.058817+00:00",
@@ -8583,6 +8597,10 @@
  "greenhouse:quintoandar": {
   "fetchedAt": "2026-11-10T13:52:32.487487+00:00",
   "name": "Grupo QuintoAndar"
+ },
+ "greenhouse:quisitivejobs": {
+  "fetchedAt": "2026-12-08T17:04:51.547101+00:00",
+  "name": "Quisitive"
  },
  "greenhouse:rackner": {
   "fetchedAt": "2026-11-09T07:28:28.413241+00:00",
